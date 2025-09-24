@@ -1,0 +1,45 @@
+header {
+    border: 1px solid;
+    background-color: #002984;
+    position: relative;
+    height: 80px;
+}
+nav {
+    position: relative;
+    height: 160px;
+}
+.nav1 {
+    background-color: #42a5f4;
+    float: left;
+    right: auto;
+    display: flex;
+    width: 50%;
+}
+.nav2 {
+    background-color: #b0bec5;
+    float: right;
+    left: auto;
+    display: flex;
+    width: 50%;
+}
+section {
+    background-color: #34474f;
+    height: 340px;
+    width: 75%;
+    float: left;
+    display: flex;
+}
+article {
+    width: 25%;
+    position: relative;
+    height: 170px;
+    left: auto;
+    float: left;
+    display: flex;
+}
+.a1 {
+    background-color: #e47a37;
+}
+.a2 {
+    background-color: #e51a23;
+}

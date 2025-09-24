@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Gestor de productos</h1>
+    
+    <form onsubmit="return false;">
+        <label for="nombre">Nombre del producto</label>
+        <input type="text" name="nombre" id="nombre"> <br>
+        <label for="cantidad">cantidad</label>
+        <input type="number" name="cantidad" id="cantidad" min="1" max="600"><br>
+        <label for="precio">Precio</label>
+        <input type="number" name="precio" id="precio"><br>
+     </form>
+     <button onclick="f1()">Ingresar producto</button><br><br>
+
+     <hr>
+     <br>
+     <form action="buscar">
+        <label for="nombrep">Nombre del producto</label>
+        <input type="text" name="nombrep" id="nombrep"><br>
+     </form>
+     <button onclick="f3()">Buscar producto</button><br><br>
+     <hr>
+     <br>
+     <table border="1" width="40%">
+         <thead id="lista">
+            <tr>
+                <td>Nombre</td>
+                <td>Cantidad</td>
+                <td>Precio</td>
+            </tr>
+         </thead>
+         <tbody id="contenido"></tbody>
+     </table>
+     <br>
+     <button onclick="f2()">Borrar valores</button>
+ </body>
+ <script>
+     const form = document.querySelector("form");
+
+     function f1() {
+         console.log(form);
+         const datosForm = new FormData(form);
+         console.log(datosForm);
+         // alert(datosForm.get("nombre"));
+ 
+         const datos = Object.fromEntries(datosForm)
+     }
+
+     const buildRow = function (nombre, cantidad, precio) {
+      return `<tr>
+                    <td>${nombre}</td>
+                    <td>${cantidad}</td>
+                    <td>${precio}</td>
+                </tr>`;
+    };
+ 
+     const f2 = function() {
+        const datosForm = new FormData(form);
+      const datos = Object.fromEntries(datosForm);
+
+      const filas = document.getElementById("contenido");
+      let strFila = filas.innerHTML;
+      strFila += buildRow(datos.nombre, datos.cantidad, datos.precio);
+      filas.innerHTML = strFila;
+
+      form.reset();
+     }
+ 
+     const f3 = function() {}
+ </script>
+ </html>

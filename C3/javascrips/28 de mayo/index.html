@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- obtener por id -->
+    <p id="pregunta">¿Donde esta sofia?</p>
+    <button onclick="responderpreguntasofia()">responda la pregunta</button>
+
+    <!-- obtener por clase -->
+     <p class="campers">Brayan</p>
+     <p class="campers">Nicolas</p>
+     <button onclick="cambiarcolorcampers()">cambiar color</button>
+
+     <!-- obtener por nombre de etiqueta -->
+      <h3>Lista mercado</h3>
+      <ul>
+        <li>Manzana</li>
+        <li>Arroz</li>
+        <li>Frijol</li>
+      </ul>
+      <button onclick="checkearListaMercado()">Checkear lista mercado</button>
+
+      <!-- obtener por selector -->
+       <!-- .bienvenida -->
+       <p class="bienvenida">bienvenidos dom c3</p>
+       <p class="bienvenida">bienvenidos dom c3 2</p>
+       <button onclick="cambiarbienvenida()">cambiar fondo</button><br><br>
+
+       <!-- obtener atributos -->
+        <img id="imagen-gato" src="/javascrips/28 de mayo/imagenes/75552.ngsversion.1422285553360.jpg" alt="gato" width="40%"><br>
+        <button onclick="verAlt()">Atributo Alt</button><br>
+        <button onclick="cambiarimagen()">Cambiar imagen</button><br>
+        <button onclick="veratributo()">ver atributo</button>
+        <hr>
+
+        <!-- toggle -->
+         <input type="text" name="name" id="name">
+         <button onclick="habilitardesabilitar()">habilitar o desbilitar</button>
+
+         <!-- borrar atributo -->
+          <a href="https://camper.campuslands.com/cursos/532/calendario" id="enlace">Sigue el link</a>
+          <button onclick="quitarlink()">Quitarlink</button>
+
+    <script src="main.js"></script>
+</body>
+</html>

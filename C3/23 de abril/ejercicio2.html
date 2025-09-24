@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+    <style>
+        * {
+            border-radius: 20px;
+            margin-top: 10px;
+            flex-flow: row wrap;
+        }
+        .titulo {
+            display: flex;
+            height: 100px;
+            background-color: #8a2be2;
+            color: #7fff1f;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav {
+            background-color: #5f9ea0;
+            height: 100px;
+        }
+
+        .contenedor1 {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .contenedor2 {
+            display: flex;
+            flex-direction: column;
+            background-color: #7fffd4;
+            width: 60vw;
+            height: 460px;
+            align-items: center;
+            
+        }
+
+        .articulo {
+            background-color: #b22222;
+            display: flex;
+            width: 58vw;
+            height: 100px;
+            margin-left: 10px;
+        }
+
+        .aside {
+            background-color: #deb887;
+            display: flex;
+            height: 460px;
+            width: 725px;
+            margin-top: -10px;
+            margin-left: 50px;
+        }
+
+        .pie {
+            display: flex;
+            background-color: #556b2f;
+            height: 100px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <header  class="titulo">
+        <div>Ejemplo de Maquetacion</div>
+    </header>
+
+    <nav>
+        <div class="nav"></div>
+    </nav>
+
+    <div class="contenedor1">
+        <main class="contenedor2">
+
+            <article class="articulo">Articulo 2</article>
+            <article class="articulo">Articulo 1</article>
+            <article class="articulo">Articulo 3</article>
+            <article class="articulo">Articulo 4</article>
+    
+            <aside><div class="aside"></div></aside>
+    
+        </main>
+    </div>
+
+    <footer><div class="pie"></div></footer>
+
+</body>
+</html>

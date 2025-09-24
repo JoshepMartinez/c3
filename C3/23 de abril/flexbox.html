@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: beige;
+        }
+        .item {
+            border: 1px solid rgb(20, 69, 69);
+            background-color: white;
+            color: black;
+            font-weight: bold;
+            /* width: 120px;
+            height: 120px; */
+            line-height: 120px;
+            text-align: center;
+            margin: 5px;
+        }
+        .contenedor {
+            border: 1px solid gray;
+            background-color: #ccc;
+            padding: 20px;
+            display: flex;
+            /* flex-direction: row; */
+            width: 88vw;
+            margin: 0 auto;
+            /* flex-wrap: wrap-reverse; */
+            justify-content: space-between;
+            flex-flow: row wrap;
+            height: 600px;
+            
+            align-items: center;
+            align-content: center;
+        }
+        .i1 {
+            background-color: lightblue;
+            order: 2;
+            flex-grow: 1;
+            flex-basis: 50%;
+        }
+        .i2 {
+            background-color: lightcoral;
+            order: 4;
+            flex-grow: 1;
+        }
+        .i3 {
+            background-color: lightgreen;
+            order: 1;
+            flex-grow: 1;
+        }
+        .i4 {
+            background-color: lightgoldenrodyellow;
+            order: 3;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Aprendiendo flex box</h1>
+    <section class="contenedor">
+        <div class="item i1">Item 1</div>
+        <div class="item i2">Item 2</div>
+        <div class="item i3">Item 3</div>
+        <div class="item i4">Item 4</div>
+
+        <!-- <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div> -->
+    </section>
+</body>
+</html>

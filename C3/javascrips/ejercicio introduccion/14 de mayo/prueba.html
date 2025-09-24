@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabla de Amortización</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #444;
+      padding: 6px;
+      text-align: right;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    label, input {
+      margin: 5px;
+    }
+    #output {
+      margin-top: 20px;
+      background: #eee;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Tabla de Amortización</h2>
+
+<label>Monto del crédito: <input type="number" id="monto" value="150000"></label>
+<label>Interés anual (%): <input type="number" id="interes" value="12"></label>
+<label>Número de pagos: <input type="number" id="pagos" value="12"></label>
+<button onclick="generarTabla()">Generar</button>
+
+<div id="output"></div>
+<div id="resultado"></div>
+
+<script>
+function generarTabla() {
+  const monto = parseFloat(document.getElementById('monto').value);
+  const interesAnual = parseFloat(document.getElementById('interes').value);
+  const meses = parseInt(document.getElementById('pagos').value);
+
+  const interesMensual = interesAnual / 12 / 100;
+  const cuota = (monto * interesMensual) / (1 - Math.pow(1 + interesMensual, -meses));
+
+  // Sección de Output
+  let outputHTML = `
+    <div id="output">
+      <strong>Monto del crédito:</strong> $${monto.toFixed(2)}<br>
+      <strong>Tasa de interés (anual):</strong> ${interesAnual}%<br>
+      <strong>Número de pagos:</strong> ${meses}<br>
+      <strong>Valor mensual:</strong> $${cuota.toFixed(2)}
+    </div>
+  `;
+
+  let saldo = monto;
+  let tablaHTML = `
+    <table>
+      <tr>
+        <th>Mes</th>
+        <th>Cuota</th>
+        <th>Interés</th>
+        <th>Capital</th>
+        <th>Saldo</th>
+      </tr>
+  `;
+
+  for (let i = 1; i <= meses; i++) {
+    const interes = saldo * interesMensual;
+    const capital = cuota - interes;
+    saldo -= capital;
+
+    tablaHTML += `
+      <tr>
+        <td>${i}</td>
+        <td>${cuota.toFixed(2)}</td>
+        <td>${interes.toFixed(2)}</td>
+        <td>${capital.toFixed(2)}</td>
+        <td>${saldo > 0 ? saldo.toFixed(2) : "0.00"}</td>
+      </tr>
+    `;
+  }
+
+  tablaHTML += "</table>";
+  document.getElementById("output").innerHTML = outputHTML;
+  document.getElementById("resultado").innerHTML = tablaHTML;
+}
+</script>
+
+</body>
+</html>

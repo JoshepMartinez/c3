@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lectura de archivos con promesas</title>
+</head>
+<body>
+    <h1>Lectura de archivos con promesas</h1>
+    <hr>
+    <br><br>
+    <input type="file" name="sefile" id="selfile">
+</body>
+<script>
+    function promesaLeerArchivo(archivo) {
+        return new Promise((resolve, reject) => {
+            const lector = new FileReader();
+
+            lector.onload = () => resolve(lector.result);
+            lector.onerror = () => reject("Error. no se puede leer el archivo");
+            
+            lector.readAsText(archivo)
+        })
+    }
+
+    document.getElementById("selfile").addEventListener("change", evento => {
+        const nombreArchivo = evento.target.files[0];
+        console.log("archivo seleccionado: ", nombreArchivo, "\n");
+
+        if (nombreArchivo) {
+            promesaLeerArchivo(nombreArchivo)
+                .then(contenido => console.log(contenido))
+                .catch(error => console.error(error));
+            
+        }
+    });
+</script>
+</html>

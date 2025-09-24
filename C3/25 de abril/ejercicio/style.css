@@ -1,0 +1,134 @@
+.contenedor {
+    background-color: white;
+    display: grid;
+    width: 120vw;
+    height: 80vw;
+    grid-template-columns: 25% 20% 20% 20%;
+    grid-template-rows: 30vw 24vw 24vw;
+    gap: 10px;
+    grid-template-areas: "c1 c1 c2 c3"
+                         "c1 c1 c4 c5"
+                         "c6 c7 c8 c9";
+}
+.contenedor:hover {
+    transition-delay: 0.5s;
+    transition: 2s;
+}
+.imagenes {
+    width: 100%; 
+    max-width: 100%; 
+    height: 50%;
+    margin-top: 30px;
+    object-fit: contain; 
+}
+.contenido1 {
+    background-color: #19232f;
+    border-radius: 3%;
+    color: white;
+    width: 300px;
+    height: 300px;
+    padding: 15px;
+    grid-area: c1;
+    margin: 5px;
+}
+.contenido1:hover {
+    background-color: gold;
+    width: 400px;
+    height: 300px;
+    transition-timing-function: ease-in-out;
+    rotate: 20deg;
+    rotate: 160deg;
+}
+
+.contenido2 {
+    background-color: #ea9c38;
+    border-radius: 100%;
+    grid-area: c2;
+    width: 140px;
+    height: 140px;
+    margin: 5px;
+}
+.contenido3 {
+    background-color: #b6c6d3;
+    border-radius: 100%;
+    grid-area: c3;
+    width: 140px;
+    height: 140px;
+    rotate: 120deg;
+}
+.contenido3:hover {
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+    transition-timing-function: ease-in-out;
+}
+.contenido4 {
+    background-color: #19232f;
+    border-radius: 100%;
+    grid-area: c4;
+    width: 140px;
+    height: 140px;
+}
+.contenido4:hover {
+    background-color: palegoldenrod;
+    width: 200px;
+    height: 200px;
+    transition-timing-function: ease-out;
+    rotate: 20deg;
+}
+.contenido5 {
+    background-color: #b6c6d3;
+    border-radius: 100%;
+    grid-area: c5;
+    width: 140px;
+    height: 140px;
+}
+.contenido5:hover {
+    background-color: red;
+    width: 400px;
+    height: 300px;
+    transition-timing-function: step-end;
+    rotate: 20deg;
+    rotate: 160deg;
+}
+.contenido6 {
+    background-color: #ea9c38;
+    border-radius: 100%;
+    grid-area: c6;
+    width: 140px;
+    height: 140px;
+}
+.contenido6:hover {
+    background-color: green;
+    width: 400px;
+    height: 300px;
+    transition-timing-function: ease-in-out;
+    rotate: 180deg;
+}
+.contenido7 {
+    background-color: #19232f;
+    border-radius: 100%;
+    grid-area: c7;
+    width: 140px;
+    height: 140px;
+}
+.contenido8 {
+    background-color: #b6c6d3;
+    border-radius: 100%;
+    grid-area: c8;
+    width: 140px;
+    height: 140px;
+}
+.contenido8:hover {
+    background-color: royalblue;
+    width: 140px;
+    height: 300px;
+    transition-timing-function: ease-in;
+}
+.contenido9 {
+    background-color: #19232f;
+    border-radius: 100%;
+    grid-area: c9;
+    width: 140px;
+    height: 140px;
+}

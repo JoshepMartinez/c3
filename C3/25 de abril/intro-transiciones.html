@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduccion a Transiciones</title>
+    <style>
+        .caja {
+            margin-top: 50px;
+            width: 100px;
+            height: 100px;
+            background-color: brown;
+            /* transition: background-color 1s, width 3s, rotate 4s; */
+            transition-delay: 0.5s;
+            transition: 2s;
+        }
+
+        /* .caja:not(:hover) {
+            background-color: coral;
+            transition: 3s;
+        } */
+
+        .caja:hover {
+            background-color: aqua;
+            width: 200px;
+            height: 200px;
+            rotate: 145deg;
+            transition-timing-function: ease-in-out;
+            /* transition: 2s; */
+        }
+    </style>
+</head>
+<body>
+    <h1>Aprendiendo Transiciones</h1>
+    <br><br>
+
+    <div class="caja"></div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: grid;
+            grid-template-columns: max-content;
+            grid-template-rows: max-content;
+        }
+
+        #uno {
+            grid-column: 1;
+        }
+
+        #dos {
+            grid-column: 2;
+        }
+
+        #tres {
+            grid-column: 3;
+        }
+
+        #cuatro {
+            grid-column: 4;
+        }
+
+
+        @media (max-width: 768px) {
+            #uno {
+                grid-column: 1;
+                grid-row: 2;
+            }
+
+            #dos {
+                grid-column: 2;
+                grid-row: 2;
+            }
+
+            #tres {
+                grid-column: 2;
+                grid-row: 3;
+            }
+
+            #cuatro {
+                grid-column: 1;
+                grid-row: 3;
+            }
+
+        }
+
+        @media (max-width: 425px) {
+            #uno {
+                grid-row: 2;
+                grid-column: 1;
+            }
+
+            #dos {
+                grid-column: 1;
+                grid-row: 4;
+            }
+
+            #tres {
+                grid-column: 1;
+                grid-row: 5;
+            }
+
+            #cuatro {
+                grid-column: 1;
+                grid-row: 3;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <h1>¡Feliz Navidad!</h1>
+    <img id="uno" src="img/image1.png"  style="height: 17pc;">
+    <img id="dos" src="img/image2.png" style="height: 17pc;">
+    <img id="tres" src="img/image3.png" style="height: 17pc;">
+    <img id="cuatro" src="img/image4.png" style="height: 17pc;">
+</body>
+</html>
